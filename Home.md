@@ -32,6 +32,7 @@ find user home dir: `echo ${home}`
 ------------------------------------------------  
 
 Scripting for listing S3 button in Boto3
+
 vi list_s3_bucket.py
 
 import boto3
